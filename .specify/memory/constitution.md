@@ -1,55 +1,46 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT:
+Version change: N/A → 1.0.0
+Added sections: All principles and governance rules specific to Evolution of Todo project
+Removed sections: Template placeholders
+Templates requiring updates:
+- .specify/templates/plan-template.md ✅ updated
+- .specify/templates/spec-template.md ✅ updated
+- .specify/templates/tasks-template.md ✅ updated
+- .specify/templates/commands/*.md ⚠ pending review
+Follow-up TODOs: None
+-->
+# Evolution of Todo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development (NON-NEGOTIABLE)
+All development must follow the Spec-Driven Development methodology: Constitution → Specs → Plan → Tasks → Implement. No agent may write code without approved specifications and tasks. All work must strictly adhere to this pipeline, with refinement occurring at the spec level, not the code level.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Agent Behavior Rules
+Agents must follow strict behavioral constraints: No manual coding by humans, no feature invention beyond approved specifications, no deviation from approved specifications, and all refinement must occur at the spec level rather than during implementation. Human input is limited to specification approval and clarification.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Phase Governance
+Each phase (I through V) is strictly scoped by its specification with clear boundaries. Future-phase features must never leak into earlier phases. Architecture may evolve only through updated specs and plans. Each phase must be completed according to its specification before proceeding to the next phase.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Technology Constraints
+The project follows a defined technology stack: Python for backend services, Next.js for frontend in later phases, FastAPI and SQLModel with Neon DB for APIs and data persistence, OpenAI Agents SDK and MCP for agent functionality, and Docker, Kubernetes, Kafka, and Dapr for infrastructure in later phases. Deviations require explicit constitutional amendment.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Quality Principles
+The project adheres to clean architecture principles with stateless services where appropriate. Code must follow established patterns, maintain clear separation of concerns, implement proper error handling, and maintain testability. All code must be maintainable, readable, and follow established quality standards.
 
-### [PRINCIPLE_6_NAME]
+### VI. Implementation Discipline
+All implementations must follow test-driven development practices with appropriate test coverage. Changes must be small, focused, and verifiable. Code reviews are mandatory for all changes, and all automated checks must pass before merging.
 
+## Technology and Architecture Standards
 
-[PRINCIPLE__DESCRIPTION]
+The Evolution of Todo project maintains specific technology and architecture standards across all phases. Backend services must be implemented in Python using FastAPI and SQLModel with Neon DB as the primary database. Later phases will introduce Next.js for frontend development. Infrastructure components including Docker, Kubernetes, Kafka, and Dapr will be introduced in appropriate phases. All agents must utilize the OpenAI Agents SDK and MCP protocols.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+The development workflow strictly follows the Spec-Driven Development lifecycle. All work begins with approved specifications in the spec phase, followed by architectural planning in the plan phase, detailed task breakdown in the tasks phase, and finally implementation. Each phase requires explicit approval before proceeding to the next. Code changes must reference specific tasks and specifications, and all work must be traceable back to approved requirements.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs all development activities for the Evolution of Todo project. All agents and human participants must comply with these principles. Amendments to this constitution require explicit approval from project leadership and must follow the established amendment procedure. All pull requests and code reviews must verify constitutional compliance. Deviations from these principles are not permitted without constitutional amendment.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-29 | **Last Amended**: 2025-12-29
